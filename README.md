@@ -12,31 +12,32 @@
 
 <!-- Project badges describe areas of work; experiment results live in the lab reports.
 
-     merged commits = 23 unique commits carried by 11 merged PRs (recounted 2026-10-05):
-     17 in third-party repos (clawd-on-desk 12: #938/#987/#998/#1088/#1105;
-     Coopanion 5: #20/#60), 6 in own repos. Static badge — recount on merges. -->
+     Recounted 2026-12-29. The 14 merged pull requests carry 26 commits.
+     Update this static badge when new pull requests merge. -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=eugenewang5425&style=for-the-badge&color=00d4ff&label=profile+visits" alt="visits" />
   <a href="https://github.com/search?q=author%3Aeugenewang5425+type%3Apr+is%3Amerged&type=issues">
-    <img src="https://img.shields.io/badge/merged%20commits-23-8250df?style=for-the-badge" alt="23 commits merged via 11 merged pull requests" />
+    <img src="https://img.shields.io/badge/merged%20commits-26-8250df?style=for-the-badge" alt="26 commits across 14 merged pull requests" />
   </a>
 </p>
 
 # Eugene Wang / 你好，我是 Eugene
 
-GIS 与遥感背景，目前学习机器人感知与控制，也在搭建一台小型双足机器人。
+我从 GIS 和遥感转向机器人感知与控制，最近在调试一台小型双足恐龙机器人。
 
-GIS and remote-sensing background. Learning robot perception and control, and building a small bipedal robot.
+I studied GIS and remote sensing. I now work on robot perception and control, testing how a small bipedal dinosaur walks and stops.
+
+[个人主页 / Website](https://eugenewang5425.github.io/)
 
 ## 项目 / Projects
 
 - **[embodied-ai-lab](https://github.com/eugenewang5425/embodied-ai-lab)** — 机器人导航和抓取的仿真实验与学习记录。 / Robot simulations · [仿真记录 / Simulation notes](https://github.com/eugenewang5425/embodied-ai-lab/blob/main/docs/73-so101-contact-feedback.md)
-- **[MicroDinosaur](https://github.com/eugenewang5425/MicroDinosaur)** — 小型双足恐龙机器人，正在设计和搭建。 / Bipedal robot build
+- **[MicroDinosaur](https://github.com/eugenewang5425/MicroDinosaur)** — 仿真对比三种构型的步态，在长尾原型机上测试起步和停车。 / Biped gait simulation and hardware tests · [走停对照 / Walk–stop tests](https://github.com/eugenewang5425/MicroDinosaur/blob/main/results/README.md)
 - **[mssact-loveda](https://github.com/eugenewang5425/mssact-loveda)** — 用遥感影像识别土地覆盖。 / Land-cover mapping
 - **[geoflow](https://github.com/eugenewang5425/geoflow)** — 用出租车轨迹分析城市出行。 / Urban mobility
 
-开源参与：[clawd-on-desk](https://github.com/eugenewang5425/clawd-on-desk) — 为桌面宠物项目修复问题。 / Desktop pet fixes
+开源参与 · [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged) — 桌面宠物问题修复 / Desktop pet fixes
 
 <details>
 <summary><b>工具与课程 / Tools & coursework</b></summary>
