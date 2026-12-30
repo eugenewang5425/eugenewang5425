@@ -37,7 +37,7 @@
   </picture>
 </a>
 
-*无尾、短尾与长尾 · MuJoCo 步态模拟 × Blender 渲染*
+*无尾、短尾、长尾 · MuJoCo × Blender*
 
 基于 Microduck 二次开发的小型双足机器人，涉及机械结构设计、舵机动力学建模、强化学习与实机运动控制。
 
