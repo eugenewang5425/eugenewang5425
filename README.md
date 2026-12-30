@@ -34,12 +34,12 @@ I work on perception and locomotion. My current project is [MicroDinosaur](https
 
 <a href="https://github.com/eugenewang5425/MicroDinosaur">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/relief-walk.png">
-    <img src="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/relief-walk.webp" alt="MicroDinosaur 2.1 无尾、2.2 短尾和 2.0 长尾在等高线山谷前行走，红色头盖和面板搭配白色眼眶" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/pier-walk.png">
+    <img src="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/pier-walk.webp" alt="MicroDinosaur 2.1 无尾、2.2 短尾和 2.0 长尾沿海边木栈桥行走，红色头盖和面板搭配白色眼眶" width="100%">
   </picture>
 </a>
 
-*从左到右为无尾、短尾和长尾。MuJoCo 仿真，Blender Cycles 渲染。*
+*从左到右为无尾、短尾和长尾。MuJoCo 步态经重定时后用 Blender Cycles 渲染。*
 
 给同一双腿换上三种躯干，尾巴会怎样影响平衡？我在 MuJoCo 里比较起步、换重和停车，再到 17 轴长尾原型机上验证。仿真里能停稳，实机撤去前进指令时还会后倒。
 
