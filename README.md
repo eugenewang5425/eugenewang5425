@@ -34,8 +34,8 @@ I work on perception and locomotion. My current project is [MicroDinosaur](https
 
 <a href="https://github.com/eugenewang5425/MicroDinosaur">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/microdinosaur.png">
-    <img src="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/microdinosaur.webp" alt="MicroDinosaur 2.1 无尾、2.2 短尾和 2.0 长尾在 MuJoCo 中行走，Blender Cycles 渲染" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/relief-walk.png">
+    <img src="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/relief-walk.webp" alt="MicroDinosaur 2.1 无尾、2.2 短尾和 2.0 长尾在等高线山谷前行走，红色头盖和面板搭配白色眼眶" width="100%">
   </picture>
 </a>
 
