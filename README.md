@@ -1,8 +1,8 @@
 # Eugene Wang
 
-我从 GIS 和遥感转向机器人感知与控制。现在我在做一台双足小恐龙，从机身设计、步态仿真一直做到原型机试走。
+本科毕业于东北林业大学地理信息科学专业，目前主要研究机器人感知与运动控制。
 
-I build legged robots and study how their shape and actuators affect movement.
+*Robotic perception and motion control · GIS and remote sensing*
 
 <div align="center">
 
@@ -39,14 +39,16 @@ I build legged robots and study how their shape and actuators affect movement.
 
 *无尾、短尾与长尾 · MuJoCo 步态模拟 × Blender 渲染*
 
-我在仿真中比较三种机身的速度上限。使用标称舵机参数时长尾更快，换用响应更快的一组参数后短尾反超。实机方面，17 轴长尾原型机已能低速迈步，头部与躯干的两颗惯性传感器也已接入。
+基于 Microduck 二次开发的小型双足机器人，涉及机械结构设计、舵机动力学建模、强化学习与实机运动控制。
+
+目前已完成长尾、短尾及无尾三种构型的设计。仿真研究主要比较不同舵机性能下三种构型的行走速度上限。实机方面，基于实测数据标定舵机模型并开展步态训练与策略迁移，长尾原型机已实现低速迈步。
 
 ## 🧭 其他项目 · Selected work
 
-- 🧠 **[Embodied AI Lab](https://github.com/eugenewang5425/embodied-ai-lab)**　把机身尺寸和制动距离纳入避障规划，用夹爪接触面校准改善仿真抓取。
-- 🛰️ **[MSSACT-Net](https://github.com/eugenewang5425/mssact-loveda)**　从遥感影像绘制土地覆盖图，分析地物边界的标注误差如何影响模型评价。
-- 🚕 **[GeoFlow](https://github.com/eugenewang5425/geoflow)**　用 Hadoop 处理纽约出租车行程，在三维地图上展示客流，结合天气和日历预测用车需求。
-- 🐾 **[clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged)**　修复桌宠拖拽卡住和主题下载时悬停状态丢失的问题。
+- 🧠 **[Embodied AI Lab](https://github.com/eugenewang5425/embodied-ai-lab)**　机器人导航与抓取仿真，涉及单目深度估计、避障路径规划与机械臂抓取。
+- 🛰️ **[MSSACT-Net](https://github.com/eugenewang5425/mssact-loveda)**　基于多尺度自注意力的遥感影像语义分割，研究地物边界标注对模型评价的影响。
+- 🚕 **[GeoFlow](https://github.com/eugenewang5425/geoflow)**　基于 Hadoop 的纽约市出租车客流分析、三维可视化与分区用车需求预测。
+- 🐾 **[clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3Aeugenewang5425+is%3Amerged)**　参与桌面宠物的交互开发，修复拖拽卡顿和主题下载期间的悬停问题。
 
 ## 🛠️ 常用工具 · Tools
 
