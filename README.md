@@ -24,16 +24,30 @@
 
 # Eugene Wang / 你好，我是 Eugene
 
-我从 GIS 和遥感转向机器人感知与控制，最近在调试一台小型双足恐龙机器人。
+我学的是 GIS 和遥感，过去用卫星影像识别森林、农田和建筑。现在我做机器人感知与控制，最近在造一台双足小恐龙。
 
-I studied GIS and remote sensing. I now work on robot perception and control, testing how a small bipedal dinosaur walks and stops.
+I work on perception and locomotion. My current project is [MicroDinosaur](https://github.com/eugenewang5425/MicroDinosaur), a small biped that I design, simulate and test in hardware.
 
-[个人主页 / Website](https://eugenewang5425.github.io/)
+[个人网站 / Website](https://eugenewang5425.github.io/)　·　[项目发布 / Releases](https://github.com/eugenewang5425/MicroDinosaur/releases)
 
-## 项目 / Projects
+## MicroDinosaur
+
+<a href="https://github.com/eugenewang5425/MicroDinosaur">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/microdinosaur.png">
+    <img src="https://raw.githubusercontent.com/eugenewang5425/MicroDinosaur/main/results/microdinosaur.webp" alt="MicroDinosaur 2.1 无尾、2.2 短尾和 2.0 长尾在 MuJoCo 中行走，Blender Cycles 渲染" width="100%">
+  </picture>
+</a>
+
+*从左到右为无尾、短尾和长尾。MuJoCo 仿真，Blender Cycles 渲染。*
+
+给同一双腿换上三种躯干，尾巴会怎样影响平衡？我在 MuJoCo 里比较起步、换重和停车，再到 17 轴长尾原型机上验证。仿真里能停稳，实机撤去前进指令时还会后倒。
+
+[机械设计与打印 / CAD](https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x)　·　[运行仿真 / MuJoCo](https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0)　·　[控制核心 / Controller preview](https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1)
+
+## 其他项目 / More projects
 
 - **[embodied-ai-lab](https://github.com/eugenewang5425/embodied-ai-lab)** — 机器人导航和抓取的仿真实验与学习记录。 / Robot simulations · [仿真记录 / Simulation notes](https://github.com/eugenewang5425/embodied-ai-lab/blob/main/docs/73-so101-contact-feedback.md)
-- **[MicroDinosaur](https://github.com/eugenewang5425/MicroDinosaur)** — 仿真对比三种构型的步态，在长尾原型机上测试起步和停车。 / Biped gait simulation and hardware tests · [走停对照 / Walk–stop tests](https://github.com/eugenewang5425/MicroDinosaur/blob/main/results/README.md)
 - **[mssact-loveda](https://github.com/eugenewang5425/mssact-loveda)** — 用遥感影像识别土地覆盖。 / Land-cover mapping
 - **[geoflow](https://github.com/eugenewang5425/geoflow)** — 用出租车轨迹分析城市出行。 / Urban mobility
 
